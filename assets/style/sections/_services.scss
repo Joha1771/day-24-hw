@@ -1,0 +1,54 @@
+.services {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 150px;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+    &-title {
+      h4 {
+        font-family: "Sora";
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $primary-color;
+        span {
+          color: $title-color;
+        }
+      }
+    }
+    &-description {
+      p {
+        font-family: "Sora";
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $description-color;
+      }
+    }
+  }
+  .services__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 30px;
+    .services__cards-card {
+      @include services__cards;
+      @media (max-width: 1440px) {
+        width: 600px;
+      }
+    }
+  }
+}

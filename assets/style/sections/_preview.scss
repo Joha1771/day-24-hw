@@ -1,0 +1,158 @@
+%card-base {
+  display: flex;
+  gap: 26px;
+  padding: 34px;
+  align-items: center;
+}
+%card-title-base {
+  font-family: "Sora";
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: $primary-color;
+}
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 150px;
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    &-title {
+      h4 {
+        font-family: "Sora";
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $primary-color;
+        span {
+          color: $title-color;
+        }
+      }
+    }
+    &-description {
+      p {
+        font-family: "Sora";
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $description-color;
+      }
+    }
+  }
+  &__search {
+    display: flex;
+    padding: 18px 24px;
+    gap: 10px;
+    background-color: $background-color;
+    width: 434px;
+    height: 60px;
+    border-radius: 48px;
+    input {
+      background-color: $background-color;
+      outline: none;
+      border: none;
+      &::placeholder {
+        background-color: $background-color;
+        font-family: "Sora";
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0;
+      }
+    }
+  }
+  &__cards {
+    padding-top: 50px;
+    display: flex;
+    gap: 50px;
+    &-wrapper1 {
+      &-card1 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+        &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card2 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card3 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card4 {
+        @extend %card-base;
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+    }
+    &-wrapper2 {
+      &-card1 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card2 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card3 {
+        @extend %card-base;
+        border-bottom: 1px solid rgb(94, 93, 93);
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+      &-card4 {
+        @extend %card-base;
+         &-title{
+            h5{
+                @extend %card-title-base;
+            }
+        }
+      }
+    }
+  }
+}

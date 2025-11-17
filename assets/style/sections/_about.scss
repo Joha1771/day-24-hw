@@ -1,0 +1,82 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 150px;
+  padding-bottom: 150px;
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    &-title {
+      h4 {
+        font-family: "Sora";
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $primary-color;
+        span {
+          color: $title-color;
+        }
+      }
+    }
+    &-description {
+      p {
+        font-family: "Sora";
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+        color: $description-color;
+      }
+    }
+  }
+  &__cards{ 
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   grid-gap: 100px;
+    @media(max-width: 1440px ){
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    &-card1{
+        @include about__cards;
+        border-right: 1px solid #1F1F1F;
+        padding-right: 50px;
+
+    }
+    &-card2{
+        @include about__cards;
+        border-right: 1px solid #1F1F1F;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    &-card3{
+        @include about__cards;
+        padding-left: 50px;
+    }
+    &-card4{
+        @include about__cards;
+        border-right: 1px solid #1F1F1F;
+        padding-right: 50px;
+    }
+    &-card5{
+        @include about__cards;
+        border-right: 1px solid #1F1F1F;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    &-card6{
+        @include about__cards;
+        padding-left: 50px;
+    }
+  }
+}
